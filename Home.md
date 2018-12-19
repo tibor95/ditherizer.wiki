@@ -30,10 +30,10 @@ The scripts tries to mimic genetic algorithm, but not working in thread, but ins
       returning least frequent on pos: 1, freq.: 21834, tresh: 38025
       returning most frequent on pos: 3, freq.: 1145910, tresh: 0
      Mutating 3 -> 1: (9, 26, 16)  ->  (40, 16, 16)
-      0 150|074|040   :  534575   117.15%
-      1 040|016|016   :  113219   24.81%
-      2 182|182|182   :  290470   63.66%
-      3 009|026|016   : 1245893   273.04%
+      0 096|001|255   :   76343   16.73%
+      1 074|217|004   :  132319   29.00%
+      2 026|217|001   :  108826   23.85%
+      3 122|000|182   :  138812   30.42%
      [ 53] Actual error: 0.181% (best: 0.194, last change:  1 ago, queue pos: 2)
      @ exporting Secovce_2016_003_4.png : 0/585
      @ exporting Secovce_2016_003_4.png : 200/585
