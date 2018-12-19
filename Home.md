@@ -1,6 +1,6 @@
 Welcome to the ditherizer wiki!
 
-This is my implementation of **Floyd–Steinberg dithering**. What might be special about this is that usually we see this dithering applied in black and white. This is fine, but not a challenge. The challenge is if you want to **reduce number of colors** of "real-world" images to very low count, like 5 or less. So while the dithering algorithm is more-less give, the picking of colors is a real challenge. And this script implements my try and fail algorithm, or perhaps we can say very primitive genetic algorithm trying to find best colors to represent the original image with as small errors as possible.
+This is my implementation of **Floyd–Steinberg dithering**. What might be special about this is that usually we see this dithering applied in black and white. This is fine, but not a challenge. The challenge is if you want to **reduce number of colors** of "real-world" images to very low count, like 5 or less. So while the dithering algorithm is more-less given, the picking of colors is a real challenge. And this script implements my try and fail algorithm, or perhaps we can say very primitive genetic algorithm trying to find best colors to represent the original image with as small errors as possible.
 
 **Some examples:**
 
