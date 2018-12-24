@@ -37,3 +37,8 @@ The scripts tries to mimic genetic algorithm, but not working in thread, but ins
       > 0.1463: [200|226|226, 062|038|028, 152|130|062, 062|093|028]
      * iteration  42
 
+**Evolution progress**
+
+You can see how algorithm is struggling to get best result with switch '-s'. New folder will be created with images from iteration steps when progress was made. Here is example of such evolution:
+
+[[images/gradient_evolution.png|gradient made of 4 colors]]
